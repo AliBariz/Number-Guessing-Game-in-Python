@@ -1,22 +1,23 @@
-# 🎯 Number Guessing Game in Python
+# Number Guessing Game
 
-A simple and fun **number guessing game** built with Python. The program randomly selects a number, and you try to guess it in as few attempts as possible. The game gives hints whether your guess is too high or too low.
+A simple number guessing game built with Streamlit.
 
----
+## How to Play
+1. The computer generates a random number between 1 and 100
+2. Try to guess the number
+3. After each guess, you'll get feedback if your guess was too high or too low
+4. Try to guess the number in as few attempts as possible!
 
-## 🕹️ How to Play
+## How to Run
 
-1. Run the Python script `number_guessing_game.py`.
-2. The program will randomly select a number between **1 and 100** (default).
-3. Enter your guesses.
-4. The program will tell you if your guess is too low, too high, or correct.
-5. Keep guessing until you find the number!
-6. The game will show the total number of attempts at the end.
+1. Install the required dependencies:
+```bash
+pip install -r requirements.txt
+```
 
----
+2. Run the Streamlit app:
+```bash
+streamlit run streamlit_number_guessing_game.py
+```
 
-## 💻 Installation
-
-1. Clone this repository:
-   ```bash
-   https://github.com/AliBariz/Number-Guessing-Game-in-Python.git
+The game interface will open in your default web browser.
