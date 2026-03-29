@@ -1,6 +1,3 @@
-# Number-Guessing-Game-in-Python
-🎯 A simple interactive number guessing game in Python. Test your luck and logic as you try to guess the randomly selected number!
-
 # 🎯 Number Guessing Game in Python
 
 A simple and fun **number guessing game** built with Python. The program randomly selects a number, and you try to guess it in as few attempts as possible. The game gives hints whether your guess is too high or too low.
