@@ -19,4 +19,4 @@ A simple and fun **number guessing game** built with Python. The program randoml
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/number-guessing-game.git
+   https://github.com/AliBariz/Number-Guessing-Game-in-Python.git
